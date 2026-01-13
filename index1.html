@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Юбилей Татьяны — 50 лет</title>
+
+  <!-- Mobile & iPhone -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background:
+        radial-gradient(circle at top, rgba(212,175,55,0.25), transparent 60%),
+        linear-gradient(180deg, #0b0b0b, #000);
+      font-family: 'Playfair Display', serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding:
+        env(safe-area-inset-top)
+        env(safe-area-inset-right)
+        env(safe-area-inset-bottom)
+        env(safe-area-inset-left);
+    }
+
+    /* Card */
+    .container {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      padding: 28px 20px 0;
+      box-shadow: 0 25px 60px rgba(212,175,55,0.35);
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    /* Gold frame */
+    .gold-frame {
+      border-radius: 16px;
+      padding: 24px 18px 26px;
+      background:
+        linear-gradient(#fff, #fff) padding-box,
+        linear-gradient(120deg, #d4af37, #fff2b0, #d4af37) border-box;
+      border: 2px solid transparent;
+      animation: shimmer 6s infinite linear;
+    }
+
+    .invitation {
+      text-align: center;
+      letter-spacing: 3px;
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 13px;
+      color: #999;
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 30px;
+      text-align: center;
+      margin: 6px 0;
+      color: #222;
+    }
+
+    .name {
+      font-family: 'Great Vibes', cursive;
+      font-size: 42px;
+      text-align: center;
+      color: #8b0000;
+      margin-bottom: 18px;
+    }
+
+    .text {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #222;
+      text-align: center;
+    }
+
+    /* Timer */
+    .timer {
+      margin: 26px 0 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .timer-item {
+      text-align: center;
+      min-width: 58px;
+    }
+
+    .timer-item span {
+      font-size: 30px;
+      font-weight: 600;
+      color: #8b0000;
+      display: inline-block;
+      animation: digitFade 0.6s ease;
+    }
+
+    .timer-item small {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #999;
+      margin-top: 2px;
+    }
+
+    .timer-sep {
+      font-size: 22px;
+      color: #d4af37;
+      margin-top: -6px;
+    }
+
+    /* Details */
+    .details {
+      background: linear-gradient(180deg, #7a0000, #540000);
+      color: #fff;
+      padding: 22px 16px 26px;
+      border-radius: 0 0 20px 20px;
+      text-align: center;
+      margin: 26px -20px 0;
+    }
+
+    .details p {
+      margin: 10px 0;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .details strong {
+      color: #ffd700;
+    }
+
+    .footer {
+      margin-top: 18px;
+      text-align: center;
+      font-style: italic;
+      color: #777;
+      font-size: 13px;
+    }
+
+    /* Animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes digitFade {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes shimmer {
+      from { background-position: 0% 50%; }to { background-position: 200% 50%; }
+    }
+
+    /* Reduce motion */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="gold-frame">
+
+    <div class="invitation">ПРИГЛАШЕНИЕ</div>
+    <div class="subtitle">Вечер, наполненный теплом и счастьем</div>
+
+    <h1>Юбилей — 50 лет</h1>
+    <div class="name">Татьяна</div>
+
+    <div class="text">
+      Дорогие родные и друзья!<br><br>
+      С огромной радостью приглашаю вас
+      разделить со мной этот красивый,
+      тёплый и по-настоящему особенный день.
+      Пусть он станет праздником улыбок,
+      искренних слов и счастливых мгновений.
+    </div>
+
+    <div class="timer">
+      <div class="timer-item">
+        <span id="days">00</span>
+        <small>дней</small>
+      </div>
+      <div class="timer-sep">•</div>
+      <div class="timer-item">
+        <span id="hours">00</span>
+        <small>часов</small>
+      </div>
+      <div class="timer-sep">•</div>
+      <div class="timer-item">
+        <span id="minutes">00</span>
+        <small>минут</small>
+      </div>
+      <div class="timer-sep">•</div>
+      <div class="timer-item">
+        <span id="seconds">00</span>
+        <small>секунд</small>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="details">
+    <p><strong>Дата и время:</strong><br>26 февраля 2026 · 17:00</p>
+    <p><strong>Место проведения:</strong><br>
+      Калужская область,<br>
+      Малоярославецкий район,<br>
+      село Детчино, ул. Советская, д. 16<br>
+      кафе «Охотник»
+    </p>
+  </div>
+</div>
+
+
+
+<script>
+const birthday = new Date("2026-02-24T00:00:00");
+
+function updateTimer() {
+  const now = new Date();
+  const diff = birthday - now;
+  if (diff <= 0) return;
+
+  document.getElementById("days").textContent =
+    Math.floor(diff / 86400000);
+  document.getElementById("hours").textContent =
+    Math.floor(diff / 3600000) % 24;
+  document.getElementById("minutes").textContent =
+    Math.floor(diff / 60000) % 60;
+  document.getElementById("seconds").textContent =
+    Math.floor(diff / 1000) % 60;
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+</script>
+
+</body>
+</html>
